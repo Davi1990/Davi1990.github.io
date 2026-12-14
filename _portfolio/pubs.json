@@ -1,0 +1,498 @@
+[
+  {
+    "title": "Excitation-Inhibition Balance and Fronto-Limbic Connectivity Distinguish TMS Treatment Outcomes in Refractory Depression",
+    "year": 2026,
+    "journal": "Biological Psychiatry",
+    "url": "https://doi.org/10.1016/j.biopsych.2026.09.027",
+    "authors": "Momi D, Wang Z, et al.",
+    "topic": "Modeling",
+    "fullAuthors": "Momi D, Wang Z, Oveisi MP, Kadak K, Bastiaens SP, Lissemore JI, Noda Y, Downar J, Vila Rodriguez F, Strafella R, Daskalakis ZJ, Zrenner C, Zomorrodi R, Rolle CE, Saggar M, Williams N, Keller CJ, Blumberger DM, Voineskos D, Griffiths JD"
+  },
+  {
+    "title": "Neurophysiological signatures of Stanford Neuromodulation Therapy in treatment resistant depression",
+    "year": 2026,
+    "journal": "Molecular Psychiatry",
+    "url": "https://doi.org/10.1038/s41380-026-03837-4",
+    "authors": "Momi D, Buchanan DM, et al.",
+    "topic": "Stimulation",
+    "fullAuthors": "Momi D, Buchanan DM, Wada M, Geoly AD, Johnson NJ, Cole EJ, Maron-Katz A, Tischler C, Cline CC, Pizzagalli DA, Saggar M, Voineskos D, Griffiths JD, Rolle CE, Keller CJ, Williams N"
+  },
+  {
+    "title": "Brain-wide reconfiguration of burst firing by psilocybin reveals 5-HT2A-dependent circuit dynamics",
+    "year": 2026,
+    "journal": "bioRxiv",
+    "url": "https://doi.org/10.64898/2026.08.14.744865",
+    "authors": "Momi D, Nahas Y, et al.",
+    "topic": "Psychedelics",
+    "preprint": true,
+    "fullAuthors": "Momi D, Nahas Y, Wyrick D, Marks LC, Claar LD, De Filippo R, Seyfourian P, Pizzagalli DA, Buice M, Ott T, Koch C, Rembado I"
+  },
+  {
+    "title": "Pre-stimulus brain states predict and control variability in stimulation responses",
+    "year": 2026,
+    "journal": "Brain Stimulation",
+    "url": "https://doi.org/10.1016/j.brs.2026.103118",
+    "authors": "Rabuffo G, Angiolelli M, Fukai T, Deco G, Sorrentino P, Momi D",
+    "topic": "Stimulation",
+    "fullAuthors": "Rabuffo G, Angiolelli M, Fukai T, Deco G, Sorrentino P, Momi D"
+  },
+  {
+    "title": "A Whole-Brain Dynamical Framework Linking Resting-State Activity to TMS-Evoked Responses",
+    "year": 2026,
+    "journal": "bioRxiv",
+    "url": "https://doi.org/10.64898/2026.07.10.737755",
+    "authors": "Veronese A, Momi D, et al.",
+    "topic": "Modeling",
+    "preprint": true,
+    "fullAuthors": "Veronese A, Momi D, Sarasso S, Corbetta M, Allegra M, Suweis S"
+  },
+  {
+    "title": "Developmental disinhibition gates language lateralization in childhood",
+    "year": 2026,
+    "journal": "Nature Communications",
+    "url": "https://doi.org/10.1038/s41467-026-71918-7",
+    "authors": "Ismail MM, Momi D, et al.",
+    "topic": "Neuroimaging",
+    "fullAuthors": "Ismail MM, Momi D, Wang Z, Bastiaens SP, Oveisi MP, Greiner HM, Mabbott DJ, Griffiths JD, Kadis DS"
+  },
+  {
+    "title": "Corticothalamic modeling of sleep neurophysiology with applications to mobile electroencephalography",
+    "year": 2026,
+    "journal": "Sleep",
+    "url": "https://doi.org/10.1093/sleep/zsaf086",
+    "authors": "Morshedzadeh T, Kadak K, et al.",
+    "topic": "Modeling",
+    "fullAuthors": "Morshedzadeh T, Kadak K, Bastiaens SP, Oveisi MP, Momi D, Wang Z, Harita S, Abou Jaude M, Aimone CA, Mann S, Hill SL, Griffiths JD"
+  },
+  {
+    "title": "Electrophysiological Biomarkers Reflect Target Engagement and Response Using Deep Brain Stimulation for Obsessive-Compulsive Disorder",
+    "year": 2026,
+    "journal": "Biological Psychiatry: Global Open Science",
+    "url": "https://doi.org/10.1016/j.bpsgos.2025.100609",
+    "authors": "Van Bogaert T, Figee M, et al.",
+    "topic": "Stimulation",
+    "fullAuthors": "Van Bogaert T, Figee M, Kopell BH, Smith A, Cha J, Song HN, Momi D, Imtiaz Z, Murthy S, Olson S, Xu E, Mayberg H, Mc Laughlin M, Choi KS, Waters AC"
+  },
+  {
+    "title": "Stimulation mapping and whole-brain modeling reveal gradients of excitability and recurrence in cortical networks",
+    "year": 2025,
+    "journal": "Nature Communications",
+    "url": "https://doi.org/10.1038/s41467-025-58187-6",
+    "authors": "Momi D, Wang Z, et al.",
+    "topic": "Modeling",
+    "fullAuthors": "Momi D, Wang Z, Parmigiani S, Mikulan E, Bastiaens SP, Oveisi MP, Kadak K, Gaglioti G, Waters AC, Hill S, Pigorini A, Keller CJ, Griffiths JD"
+  },
+  {
+    "title": "A comprehensive investigation of intracortical and corticothalamic models of the alpha rhythm",
+    "year": 2025,
+    "journal": "PLOS Computational Biology",
+    "url": "https://doi.org/10.1371/journal.pcbi.1012926",
+    "authors": "Bastiaens SP, Momi D, Griffiths JD",
+    "topic": "Modeling",
+    "fullAuthors": "Bastiaens SP, Momi D, Griffiths JD"
+  },
+  {
+    "title": "Computational modeling of whole-brain dynamics: a review of neurosurgical applications",
+    "year": 2024,
+    "journal": "Journal of Neurosurgery",
+    "url": "https://doi.org/10.3171/2023.5.JNS23250",
+    "authors": "Lang S, Momi D, et al.",
+    "topic": "Modeling",
+    "fullAuthors": "Lang S, Momi D, Vetkas A, Santyr B, Yang AZ, Kalia SK, Griffiths JD, Lozano A"
+  },
+  {
+    "title": "TMS-evoked responses are driven by recurrent large-scale network dynamics",
+    "year": 2023,
+    "journal": "eLife",
+    "url": "https://doi.org/10.7554/eLife.83232",
+    "authors": "Momi D, Wang Z, Griffiths JD",
+    "topic": "Modeling",
+    "fullAuthors": "Momi D, Wang Z, Griffiths JD"
+  },
+  {
+    "title": "Identifying Neurophysiological Markers of Intermittent Theta Burst Stimulation in Treatment-Resistant Depression Using Transcranial Magnetic Stimulation-Electroencephalography",
+    "year": 2023,
+    "journal": "Biological Psychiatry",
+    "url": "https://doi.org/10.1016/j.biopsych.2023.04.011",
+    "authors": "Strafella R, Momi D, et al.",
+    "topic": "Stimulation",
+    "fullAuthors": "Strafella R, Momi D, Zomorrodi R, Lissemore J, Noda Y, Chen R, Rajji TK, Griffiths JD, Vila-Rodriguez F, Downar J, Daskalakis ZJ, Blumberger DM, Voineskos D"
+  },
+  {
+    "title": "Phase-dependent local brain states determine the impact of image-guided transcranial magnetic stimulation on motor network electroencephalographic synchronization",
+    "year": 2022,
+    "journal": "The Journal of Physiology",
+    "url": "https://doi.org/10.1113/JP282393",
+    "authors": "Momi D, Ozdemir RA, et al.",
+    "topic": "Stimulation",
+    "fullAuthors": "Momi D, Ozdemir RA, Tadayon E, Boucher P, Di Domenico A, Fasolo M, Shafi MM, Pascual-Leone A, Santarnecchi E"
+  },
+  {
+    "title": "Maximizing brain networks engagement via individualized connectome-wide target search",
+    "year": 2022,
+    "journal": "Brain Stimulation",
+    "url": "https://doi.org/10.1016/j.brs.2022.09.011",
+    "authors": "Menardi A, Momi D, et al.",
+    "topic": "Stimulation",
+    "fullAuthors": "Menardi A, Momi D, Vallesi A, Barabási AL, Towlson EK, Santarnecchi E"
+  },
+  {
+    "title": "Effect of group-based vs individualized stimulation site selection on reliability of network-targeted TMS",
+    "year": 2022,
+    "journal": "NeuroImage",
+    "url": "https://doi.org/10.1016/j.neuroimage.2022.119714",
+    "authors": "Menardi A, Ozdemir RA, Momi D, et al.",
+    "topic": "Stimulation",
+    "fullAuthors": "Menardi A, Ozdemir RA, Momi D, Tadayon E, Boucher P, Vallesi A, Pascual-Leone A, Shafi MM, Santarnecchi E"
+  },
+  {
+    "title": "Mapping Inter-individual Functional Connectivity Variability in TMS Targets for Major Depressive Disorder",
+    "year": 2022,
+    "journal": "Frontiers in Psychiatry",
+    "url": "https://doi.org/10.3389/fpsyt.2022.902089",
+    "authors": "Harita S, Momi D, Mazza F, Griffiths JD",
+    "topic": "Neuroimaging",
+    "fullAuthors": "Harita S, Momi D, Mazza F, Griffiths JD"
+  },
+  {
+    "title": "Perturbation of resting-state network nodes preferentially propagates to structurally rather than functionally connected regions",
+    "year": 2021,
+    "journal": "Scientific Reports",
+    "url": "https://doi.org/10.1038/s41598-021-90663-z",
+    "authors": "Momi D, Ozdemir RA, et al.",
+    "topic": "Neuroimaging",
+    "fullAuthors": "Momi D, Ozdemir RA, Tadayon E, Boucher P, Di Domenico A, Fasolo M, Shafi MM, Pascual-Leone A, Santarnecchi E"
+  },
+  {
+    "title": "Network-level macroscale structural connectivity predicts propagation of transcranial magnetic stimulation",
+    "year": 2021,
+    "journal": "NeuroImage",
+    "url": "https://doi.org/10.1016/j.neuroimage.2020.117698",
+    "authors": "Momi D, Ozdemir RA, et al.",
+    "topic": "Neuroimaging",
+    "fullAuthors": "Momi D, Ozdemir RA, Tadayon E, Boucher P, Shafi MM, Pascual-Leone A, Santarnecchi E"
+  },
+  {
+    "title": "Long-lasting connectivity changes induced by intensive first-person shooter gaming",
+    "year": 2021,
+    "journal": "Brain Imaging and Behavior",
+    "url": "https://doi.org/10.1007/s11682-020-00350-2",
+    "authors": "Momi D, Smeralda CL, et al.",
+    "topic": "Plasticity",
+    "fullAuthors": "Momi D, Smeralda CL, Di Lorenzo G, Neri F, Rossi S, Rossi A, Santarnecchi E"
+  },
+  {
+    "title": "Functional connectivity changes and symptoms improvement after personalized, double-daily dosing, repetitive transcranial magnetic stimulation in obsessive-compulsive disorder: A pilot study",
+    "year": 2021,
+    "journal": "Journal of Psychiatric Research",
+    "url": "https://doi.org/10.1016/j.jpsychires.2020.10.030",
+    "authors": "Mantovani A, Neri F, et al.",
+    "topic": "Stimulation",
+    "fullAuthors": "Mantovani A, Neri F, D'Urso G, Mencarelli L, Tatti E, Momi D, Menardi A, Sprugnoli G, Santarnecchi E, Rossi S"
+  },
+  {
+    "title": "Cognitive Enhancement via Network-Targeted Cortico-cortical Associative Brain Stimulation",
+    "year": 2020,
+    "journal": "Cerebral Cortex",
+    "url": "https://doi.org/10.1093/cercor/bhz182",
+    "authors": "Momi D, Neri F, et al.",
+    "topic": "Plasticity",
+    "fullAuthors": "Momi D, Neri F, Coiro G, Smeralda C, Veniero D, Sprugnoli G, Rossi A, Pascual-Leone A, Rossi S, Santarnecchi E"
+  },
+  {
+    "title": "Thalamic morphometric changes induced by first-person action videogame training",
+    "year": 2019,
+    "journal": "European Journal of Neuroscience",
+    "url": "https://doi.org/10.1111/ejn.14272",
+    "authors": "Momi D, Smeralda C, et al.",
+    "topic": "Plasticity",
+    "fullAuthors": "Momi D, Smeralda C, Sprugnoli G, Neri F, Rossi S, Rossi A, Di Lorenzo G, Santarnecchi E"
+  },
+  {
+    "title": "Acute and long-lasting cortical thickness changes following intensive first-person action videogame practice",
+    "year": 2018,
+    "journal": "Behavioural Brain Research",
+    "url": "https://doi.org/10.1016/j.bbr.2018.06.013",
+    "authors": "Momi D, Smeralda C, et al.",
+    "topic": "Plasticity",
+    "fullAuthors": "Momi D, Smeralda C, Sprugnoli G, Ferrone S, Rossi S, Rossi A, Di Lorenzo G, Santarnecchi E"
+  },
+  {
+    "title": "Neural network plasticity in Parkinson’s disease: the impact of exercise-driven modulation",
+    "year": 2026,
+    "journal": "Frontiers in Rehabilitation Sciences",
+    "url": "https://doi.org/10.3389/fresc.2026.1859762",
+    "authors": "Alberti M, Momi D, et al.",
+    "topic": "Plasticity",
+    "fullAuthors": "Alberti M, Momi D, Battisti C, Marconi R, Ginanneschi F, Rossi A, Monti L"
+  },
+  {
+    "title": "N100 as a response prediction biomarker for accelerated 1 Hz right DLPFC-rTMS in major depression",
+    "year": 2024,
+    "journal": "Journal of Affective Disorders",
+    "url": "https://doi.org/10.1016/j.jad.2024.07.131",
+    "authors": "Sheen JZ, Mazza F, Momi D, et al.",
+    "topic": "Stimulation",
+    "fullAuthors": "Sheen JZ, Mazza F, Momi D, Miron JP, Mansouri F, Russell T, Zhou R, Hyde M, Fox L, Voetterl H, Bou Assi E, Daskalakis ZJ, Blumberger DM, Griffiths JD, Downar J"
+  },
+  {
+    "title": "Time reproduction, bisection and doubling: a novel paradigm to investigate the effect of the internal clock on time estimation",
+    "year": 2023,
+    "journal": "Psychological Research",
+    "url": "https://doi.org/10.1007/s00426-022-01745-0",
+    "authors": "Momi D, Prete G, et al.",
+    "topic": "Cognition",
+    "fullAuthors": "Momi D, Prete G, Di Crosta A, La Malva P, Palumbo R, Ceccato I, Bartolini E, Palumbo R, Mammarella N, Fasolo M, Di Domenico A"
+  },
+  {
+    "title": "Reliability of resting-state EEG modulation by continuous and intermittent theta burst stimulation of the primary motor cortex: a sham-controlled study",
+    "year": 2023,
+    "journal": "Scientific Reports",
+    "url": "https://doi.org/10.1038/s41598-023-45512-6",
+    "authors": "Rodionov A, Ozdemir RA, et al.",
+    "topic": "Stimulation",
+    "fullAuthors": "Rodionov A, Ozdemir RA, Benwell CSY, Fried PJ, Boucher P, Momi D, Ross JM, Santarnecchi E, Pascual-Leone A, Shafi MM"
+  },
+  {
+    "title": "\"When did you see it?\" The effect of emotional valence on temporal source memory in aging",
+    "year": 2022,
+    "journal": "Cognition & Emotion",
+    "url": "https://doi.org/10.1080/02699931.2022.2069683",
+    "authors": "Ceccato I, La Malva P, et al.",
+    "topic": "Cognition",
+    "fullAuthors": "Ceccato I, La Malva P, Di Crosta A, Palumbo R, Gatti M, Momi D, Logrieco MGM, Fasolo M, Mammarella N, Borella E, Di Domenico A"
+  },
+  {
+    "title": "A checklist for assessing the methodological quality of concurrent tES-fMRI studies (ContES checklist): a consensus study and statement",
+    "year": 2022,
+    "journal": "Nature Protocols",
+    "url": "https://doi.org/10.1038/s41596-021-00664-5",
+    "authors": "Ekhtiari H, Ghobadi-Azbari P, et al.",
+    "topic": "Stimulation",
+    "fullAuthors": "Ekhtiari H, Ghobadi-Azbari P, Thielscher A, Antal A, Li LM, Shereen AD, Cabral-Calderin Y, Keeser D, Bergmann TO, Jamil A, Violante IR, Almeida J, Meinzer M, Siebner HR, Woods AJ, Stagg CJ, Abend R, Antonenko D, Auer T, Bächinger M, Baeken C, Barron HC, Chase HW, Crinion J, Datta A, Davis MH, Ebrahimi M, Esmaeilpour Z, Falcone B, Fiori V, Ghodratitoostani I, Gilam G, Grabner RH, Greenspan JD, Groen G, Hartwigsen G, Hauser TU, Herrmann CS, Juan CH, Krekelberg B, Lefebvre S, Liew SL, Madsen KH, Mahdavifar-Khayati R, Malmir N, Marangolo P, Martin AK, Meeker TJ, Mohaddes Ardabili H, Moisa M, Momi D, Mulyana B, Opitz A, Orlov N, Ragert P, Ruff CC, Ruffini G, Ruttorf M, Sangchooli A, Schellhorn K, Schlaug G, Sehm B, Soleimani G, Tavakoli H, Thompson B, Timmann D, Tsuchiyagaito A, Ulrich M, Vosskuhl J, Weinrich CA, Zare-Bidoky M, Zhang X, Zoefel B, Nitsche MA, Bikson M"
+  },
+  {
+    "title": "Sham-derived effects and the minimal reliability of theta burst stimulation",
+    "year": 2021,
+    "journal": "Scientific Reports",
+    "url": "https://doi.org/10.1038/s41598-021-98751-w",
+    "authors": "Boucher PO, Ozdemir RA, Momi D, et al.",
+    "topic": "Stimulation",
+    "fullAuthors": "Boucher PO, Ozdemir RA, Momi D, Burke MJ, Jannati A, Fried PJ, Pascual-Leone A, Shafi MM, Santarnecchi E"
+  },
+  {
+    "title": "Brainhack: Developing a culture of open, inclusive, community-driven neuroscience",
+    "year": 2021,
+    "journal": "Neuron",
+    "url": "https://doi.org/10.1016/j.neuron.2021.04.001",
+    "authors": "Gau R, et al., Brainhack Community",
+    "topic": "Open science",
+    "fullAuthors": "Gau R, Noble S, Heuer K, Bottenhorn KL, Bilgin IP, Yang YF, Huntenburg JM, Bayer JMM, Bethlehem RAI, Rhoads SA, Vogelbacher C, Borghesani V, Levitis E, Wang HT, Van Den Bossche S, Kobeleva X, Legarreta JH, Guay S, Atay SM, Varoquaux GP, Huijser DC, Sandström MS, Herholz P, Nastase SA, Badhwar A, Dumas G, Schwab S, Moia S, Dayan M, Bassil Y, Brooks PP, Mancini M, Shine JM, O'Connor D, Xie X, Poggiali D, Friedrich P, Heinsfeld AS, Riedl L, Toro R, Caballero-Gaudes C, Eklund A, Garner KG, Nolan CR, Demeter DV, Barrios FA, Merchant JS, McDevitt EA, Oostenveld R, Craddock RC, Rokem A, Doyle A, Ghosh SS, Nikolaidis A, Stanley OW, Uruñuela E, Brainhack Community (including Momi D)"
+  },
+  {
+    "title": "Brain Functional Correlates of Episodic Memory Using an Ecological Free Recall Task",
+    "year": 2021,
+    "journal": "Brain Sciences",
+    "url": "https://doi.org/10.3390/brainsci11070911",
+    "authors": "Neri F, Cappa SF, et al.",
+    "topic": "Cognition",
+    "fullAuthors": "Neri F, Cappa SF, Mencarelli L, Momi D, Santarnecchi E, Rossi S"
+  },
+  {
+    "title": "Personalized Adaptive Training Improves Performance at a Professional First-Person Shooter Action Videogame",
+    "year": 2021,
+    "journal": "Frontiers in Psychology",
+    "url": "https://doi.org/10.3389/fpsyg.2021.598410",
+    "authors": "Neri F, Smeralda CL, Momi D, et al.",
+    "topic": "Plasticity",
+    "fullAuthors": "Neri F, Smeralda CL, Momi D, Sprugnoli G, Menardi A, Ferrone S, Rossi S, Rossi A, Di Lorenzo G, Santarnecchi E"
+  },
+  {
+    "title": "Reproducibility of cortical response modulation induced by intermittent and continuous theta-burst stimulation of the human motor cortex",
+    "year": 2021,
+    "journal": "Brain Stimulation",
+    "url": "https://doi.org/10.1016/j.brs.2021.05.013",
+    "authors": "Ozdemir RA, Boucher P, et al.",
+    "topic": "Stimulation",
+    "fullAuthors": "Ozdemir RA, Boucher P, Fried PJ, Momi D, Jannati A, Pascual-Leone A, Santarnecchi E, Shafi MM"
+  },
+  {
+    "title": "Cortical responses to noninvasive perturbations enable individual brain fingerprinting",
+    "year": 2021,
+    "journal": "Brain Stimulation",
+    "url": "https://doi.org/10.1016/j.brs.2021.02.005",
+    "authors": "Ozdemir RA, Tadayon E, et al.",
+    "topic": "Stimulation",
+    "fullAuthors": "Ozdemir RA, Tadayon E, Boucher P, Sun H, Momi D, Ganglberger W, Westover MB, Pascual-Leone A, Santarnecchi E, Shafi MM"
+  },
+  {
+    "title": "Overlapping and dissociable brain activations for fluid intelligence and executive functions",
+    "year": 2021,
+    "journal": "Cognitive, Affective & Behavioral Neuroscience",
+    "url": "https://doi.org/10.3758/s13415-021-00870-4",
+    "authors": "Santarnecchi E, Momi D, et al.",
+    "topic": "Cognition",
+    "fullAuthors": "Santarnecchi E, Momi D, Mencarelli L, Plessow F, Saxena S, Rossi S, Rossi A, Mathan S, Pascual-Leone A"
+  },
+  {
+    "title": "Comparison of Different Post-Processing Algorithms for Dynamic Susceptibility Contrast Perfusion Imaging of Multiple Sclerosis Lesions: A Time to Peak Analysis",
+    "year": 2021,
+    "journal": "Journal of Experimental Neurology",
+    "url": "https://doi.org/10.33696/Neurol.2.049",
+    "authors": "Monti L, Momi D, et al.",
+    "topic": "Neuroimaging",
+    "fullAuthors": "Monti L, Momi D, Casseri T, Del Roscio D, Bellini M, Rossi A"
+  },
+  {
+    "title": "Impact of network-targeted multichannel transcranial direct current stimulation on intrinsic and network-to-network functional connectivity",
+    "year": 2020,
+    "journal": "Journal of Neuroscience Research",
+    "url": "https://doi.org/10.1002/jnr.24690",
+    "authors": "Mencarelli L, Menardi A, et al.",
+    "topic": "Stimulation",
+    "fullAuthors": "Mencarelli L, Menardi A, Neri F, Monti L, Ruffini G, Salvador R, Pascual-Leone A, Momi D, Sprugnoli G, Rossi A, Rossi S, Santarnecchi E"
+  },
+  {
+    "title": "Individualized perturbation of the human connectome reveals reproducible biomarkers of network dynamics relevant to cognition",
+    "year": 2020,
+    "journal": "Proceedings of the National Academy of Sciences",
+    "url": "https://doi.org/10.1073/pnas.1911240117",
+    "authors": "Ozdemir RA, Tadayon E, et al.",
+    "topic": "Stimulation",
+    "fullAuthors": "Ozdemir RA, Tadayon E, Boucher P, Momi D, Karakhanyan KA, Fox MD, Halko MA, Pascual-Leone A, Shafi MM, Santarnecchi E"
+  },
+  {
+    "title": "Peculiarities of Functional Connectivity—including Cross-Modal Patterns—in Professional Karate Athletes: Correlations with Cognitive and Motor Performances",
+    "year": 2019,
+    "journal": "Neural Plasticity",
+    "url": "https://doi.org/10.1155/2019/6807978",
+    "authors": "Berti B, Momi D, et al.",
+    "topic": "Neuroimaging",
+    "fullAuthors": "Berti B, Momi D, Sprugnoli G, Neri F, Bonifazi M, Rossi A, Muscettola MM, Benocci R, Santarnecchi E, Rossi S"
+  },
+  {
+    "title": "Stimuli, presentation modality, and load-specific brain activity patterns during n-back task",
+    "year": 2019,
+    "journal": "Human Brain Mapping",
+    "url": "https://doi.org/10.1002/hbm.24633",
+    "authors": "Mencarelli L, Neri F, Momi D, et al.",
+    "topic": "Cognition",
+    "fullAuthors": "Mencarelli L, Neri F, Momi D, Menardi A, Rossi S, Rossi A, Santarnecchi E"
+  },
+  {
+    "title": "Functional and Brain Activation Changes Following Specialized Upper-Limb Exercise in Parkinson's Disease",
+    "year": 2019,
+    "journal": "Frontiers in Human Neuroscience",
+    "url": "https://doi.org/10.3389/fnhum.2019.00350",
+    "authors": "Messa LV, Ginanneschi F, Momi D, et al.",
+    "topic": "Plasticity",
+    "fullAuthors": "Messa LV, Ginanneschi F, Momi D, Monti L, Battisti C, Cioncoloni D, Pucci B, Santarnecchi E, Rossi A"
+  },
+  {
+    "title": "Reduction of intratumoral brain perfusion by noninvasive transcranial electrical stimulation",
+    "year": 2019,
+    "journal": "Science Advances",
+    "url": "https://doi.org/10.1126/sciadv.aau9309",
+    "authors": "Sprugnoli G, Monti L, et al.",
+    "topic": "Stimulation",
+    "fullAuthors": "Sprugnoli G, Monti L, Lippa L, Neri F, Mencarelli L, Ruffini G, Salvador R, Oliveri G, Batani B, Momi D, Cerase A, Pascual-Leone A, Rossi A, Rossi S, Santarnecchi E"
+  },
+  {
+    "title": "Modulation of network-to-network connectivity via spike-timing-dependent noninvasive brain stimulation",
+    "year": 2018,
+    "journal": "Human Brain Mapping",
+    "url": "https://doi.org/10.1002/hbm.24329",
+    "authors": "Santarnecchi E, Momi D, et al.",
+    "topic": "Stimulation",
+    "fullAuthors": "Santarnecchi E, Momi D, Sprugnoli G, Neri F, Pascual-Leone A, Rossi A, Rossi S"
+  },
+  {
+    "title": "Age of Insomnia Onset Correlates with a Reversal of Default Mode Network and Supplementary Motor Cortex Connectivity",
+    "year": 2018,
+    "journal": "Neural Plasticity",
+    "url": "https://doi.org/10.1155/2018/3678534",
+    "authors": "Santarnecchi E, Del Bianco C, et al.",
+    "topic": "Neuroimaging",
+    "fullAuthors": "Santarnecchi E, Del Bianco C, Sicilia I, Momi D, Di Lorenzo G, Ferrone S, Sprugnoli G, Rossi S, Rossi A"
+  },
+  {
+    "title": "Brain functional connectivity correlates of coping styles",
+    "year": 2018,
+    "journal": "Cognitive, Affective & Behavioral Neuroscience",
+    "url": "https://doi.org/10.3758/s13415-018-0583-7",
+    "authors": "Santarnecchi E, Sprugnoli G, et al.",
+    "topic": "Neuroimaging",
+    "fullAuthors": "Santarnecchi E, Sprugnoli G, Tatti E, Mencarelli L, Neri F, Momi D, Di Lorenzo G, Pascual-Leone A, Rossi S, Rossi A"
+  },
+  {
+    "title": "Alpha rhythm subharmonics underlie responsiveness to theta burst stimulation via calcium metaplasticity",
+    "year": 2025,
+    "journal": "eLife",
+    "url": "https://doi.org/10.7554/eLife.108563.1",
+    "authors": "Kadak K, Momi D, et al.",
+    "topic": "Modeling",
+    "fullAuthors": "Kadak K, Momi D, Wang Z, Bastiaens SP, Oveisi MP, Morshedzadeh T, Ismail M, Fousek J, Griffiths JD",
+    "preprint": true,
+    "reviewed": true
+  },
+  {
+    "title": "Ibogaine is associated with reorganization of high-beta brain networks in veterans with post-traumatic stress disorder",
+    "year": 2026,
+    "journal": "bioRxiv",
+    "url": "https://doi.org/10.64898/2026.03.20.713241",
+    "authors": "Shinozuka K, Rosso M, et al.",
+    "topic": "Psychedelics",
+    "fullAuthors": "Shinozuka K, Rosso M, Chaiken A, Lissemore JI, Jones R, Descalco N, Subramani V, Belgers M, Cherian KN, Arns M, Momi D, Airan RD, Bonetti L, Schellekens A, Adamson MM, Keller CJ, Rolle C",
+    "preprint": true
+  },
+  {
+    "title": "State-dependent relationship between lower and higher order networks in fMRI brain dynamics",
+    "year": 2025,
+    "journal": "bioRxiv",
+    "url": "https://doi.org/10.1101/2025.03.14.638301",
+    "authors": "Harita S, Momi D, Wang Z, Griffiths JD",
+    "topic": "Modeling",
+    "fullAuthors": "Harita S, Momi D, Wang Z, Griffiths JD",
+    "preprint": true
+  },
+  {
+    "title": "Corticothalamic circuit mechanisms underlying brain region and ageing variations in resting-state alpha activity",
+    "year": 2025,
+    "journal": "bioRxiv",
+    "url": "https://doi.org/10.1101/2025.08.08.669373",
+    "authors": "Bastiaens SP, Momi D, et al.",
+    "topic": "Modeling",
+    "fullAuthors": "Bastiaens SP, Momi D, Rokos L, Morshedzadeh T, Kadak K, Oveisi MP, Griffiths JD",
+    "preprint": true
+  },
+  {
+    "title": "The role of inhibition in resting-state fMRI negative correlations",
+    "year": 2024,
+    "journal": "bioRxiv",
+    "url": "https://doi.org/10.1101/2024.03.01.583030",
+    "authors": "Harita S, Momi D, et al.",
+    "topic": "Modeling",
+    "fullAuthors": "Harita S, Momi D, Wang Z, Bastiaens SP, Griffiths JD",
+    "preprint": true
+  },
+  {
+    "title": "Assessing the Validity and Reliability of HD-DOT TD-fNIRS Resting-State Measurements in Rapid Succession Data Collection Settings",
+    "year": 2024,
+    "journal": "bioRxiv",
+    "url": "https://doi.org/10.1101/2024.03.04.583362",
+    "authors": "Oveisi MP, Momi D, et al.",
+    "topic": "Neuroimaging",
+    "fullAuthors": "Oveisi MP, Momi D, Morshedzadeh T, Bastiaens SP, Griffiths JD",
+    "preprint": true
+  },
+  {
+    "title": "Deep Learning-Based Parameter Estimation for Neurophysiological Models of Neuroimaging Data",
+    "year": 2022,
+    "journal": "bioRxiv",
+    "url": "https://doi.org/10.1101/2022.05.19.492664",
+    "authors": "Griffiths JD, Wang Z, et al.",
+    "topic": "Modeling",
+    "fullAuthors": "Griffiths JD, Wang Z, Ather SH, Momi D, Rich S, Diaconescu A, McIntosh AR, Shen K",
+    "preprint": true
+  }
+]
